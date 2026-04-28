@@ -1,0 +1,8 @@
+[MASTER]
+ignore=venv,__pycache__
+
+[MESSAGES CONTROL]
+disable=C0114, C0115, C0116  # omite advertencias de docstrings faltantes
+
+[FORMAT]
+max-line-length=120
